@@ -1,0 +1,32 @@
+{
+  "title": "Dhaqaalaha Dalka Soomaaliya",
+  "population_occupations": {
+    "nomadic_livestock": "60% Reer Miyi (Xoolo dhaqato)",
+    "urban_trade": "20% Reer Magaal (Ganacsi & Adeegyo)",
+    "farming": "15% Beeraley",
+    "fishing": "5% Kaluumaysato"
+  },
+  "historical_factories": [
+    {
+      "name": "Warshadda Sonkorta Jowhar",
+      "year": "1962"
+    },
+    {
+      "name": "Warshadda Caanaha Xamar",
+      "year": "1966"
+    },
+    {
+      "name": "Warshadda Dharka Balcad",
+      "year": "1968"
+    },
+    {
+      "name": "Warshadda Kaluunka Laasqoray",
+      "year": "1970"
+    },
+    {
+      "name": "Warshadda Hilibka ee Kismaayo",
+      "year": "1973"
+    }
+  ],
+  "source_tag": "PDF & Research"
+}

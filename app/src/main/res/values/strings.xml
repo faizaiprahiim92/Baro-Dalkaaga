@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BARO DALKAAGA</string>
+    <string name="app_tagline">Baro dalkaaga, taariikhda iyo dadkaaga</string>
+    <string name="splash_loading">Waa la soo rarayaa…</string>
+
+    <string name="nav_home">Bogga Hore</string>
+    <string name="nav_regions">Gobollada</string>
+    <string name="nav_search">Raadi</string>
+    <string name="nav_education">Waxbarasho</string>
+    <string name="nav_about">Nagu Saabsan</string>
+
+    <string name="home_welcome_title">Ku soo dhawow BARO DALKAAGA</string>
+    <string name="home_welcome_body">Baro juqraafiga, dhaqaalaha, taariikhda iyo maamulka 18 gobol iyo 92 degmo ee Soomaaliya. Xogta maamulka waxay ku saleysan tahay OCHA COD-AB v03.</string>
+    <string name="home_stats_regions">Gobollada</string>
+    <string name="home_stats_districts">Degmooyinka</string>
+    <string name="home_stats_verified">Xog la xaqiijiyay</string>
+
+    <string name="home_map_title">Khariidadda Soomaaliya</string>
+    <string name="home_map_body">Fur khariidadda isku dhafan si aad u baadho gobollada, degmooyinka iyo xuduudaha maamulka.</string>
+    <string name="home_map_button">Fur Khariidadda</string>
+
+    <string name="home_regions_title">Baadh 18 Gobollada</string>
+    <string name="home_regions_body">Liis dhammaystiran oo gobollada Soomaaliya ah, oo leh magaalooyinka madaxda iyo tirada degmooyinka.</string>
+    <string name="home_regions_button">Baadh Gobollada</string>
+
+    <string name="home_search_title">Raadi Soomaaliya</string>
+    <string name="home_search_body">Raadi gobol ama degmo magaceeda, magaca rasmiga ah, P-code ama magacyo kale.</string>
+    <string name="home_search_button">Raadi Gobol ama Degmo</string>
+
+    <string name="home_education_title">Qaybaha Waxbarashada</string>
+    <string name="home_education_body">Juqraafi, dhaqaale, beeraha, xoolaha, kaluumaysi, ganacsi, khayraad, taariikh iyo meelo caan ah.</string>
+    <string name="home_education_button">Arag Qaybaha Waxbarashada</string>
+    <string name="home_featured_title">Xogta La Xusuusto</string>
+    <string name="home_featured_empty">Macluumaad dheeraad ah ayaa loo baahan yahay.</string>
+    <string name="home_about_title">Nagu Saabsan</string>
+    <string name="home_about_body">BARO DALKAAGA waa app waxbarasho oo Soomaali ah oo isku daraya khariidad, xog maamuleed iyo aqoon dalka.</string>
+    <string name="home_about_button">Akhri Nagu Saabsan</string>
+
+    <string name="map_title">Khariidadda Soomaaliya</string>
+    <string name="header_map">Khariidadda</string>
+    <string name="open_map">Fur Khariidadda</string>
+    <string name="view_on_map">Ku eeg Khariidadda</string>
+    <string name="view_full_details">Arag faahfaahinta buuxda</string>
+    <string name="open_region">Baadh Gobolka</string>
+    <string name="explore_region">Baadh</string>
+    <string name="explore_districts">Arag Degmooyinka</string>
+    <string name="all_districts">Dhammaan Degmooyinka</string>
+    <string name="back">Dib u noqo</string>
+    <string name="close">Xir</string>
+    <string name="loading">Waa la soo rarayaa…</string>
+    <string name="no_results">Wax natiijo ah lama helin</string>
+    <string name="search_hint">Raadi gobol ama degmo…</string>
+    <string name="search_title">Raadi Soomaaliya</string>
+    <string name="search_body">Ku qor magaca gobolka, degmada, xarunta maamulka, P-code ama magac kale oo la yaqaan.</string>
+    <string name="search_start_hint">Natiijooyinka waxay ka soo muuqan doonaan marka aad wax qorto.</string>
+    <string name="search_result_region">Gobol</string>
+    <string name="search_result_district">Degmo</string>
+
+    <string name="regions_title">Gobollada Soomaaliya</string>
+    <string name="regions_subtitle">18 gobol oo leh xog maamuleed la xaqiijiyay iyo tirada degmooyinka.</string>
+    <string name="region_count_format">%1$d Gobol</string>
+    <string name="district_count_format">%1$d Degmo</string>
+    <string name="district_count_ocha_format">OCHA: %1$d degmo</string>
+    <string name="region_label">Gobolka</string>
+    <string name="districts_label">Degmooyinka</string>
+    <string name="district_label">Degmada</string>
+    <string name="region_details">Faahfaahinta Gobolka</string>
+    <string name="district_details">Faahfaahinta Degmada</string>
+    <string name="district_list_title_format">Degmooyinka %1$s</string>
+    <string name="region_not_found">Gobolkan lama helin.</string>
+    <string name="district_not_found">Degmadan lama helin.</string>
+    <string name="data_unavailable">Macluumaad dheeraad ah ayaa loo baahan yahay.</string>
+    <string name="data_load_error">Xogta app-ka lama soo rari karin. Fadlan dib u fur app-ka.</string>
+    <string name="source_label">Isha xogta</string>
+    <string name="source_version_label">Nooca xogta</string>
+    <string name="pcode_label">P-code</string>
+    <string name="region_pcode_label">P-code gobolka</string>
+    <string name="capital_label">Magaalo Madaxda</string>
+    <string name="admin_center_label">Xarunta Maamulka</string>
+    <string name="area_label">Bedka</string>
+    <string name="population_label">Tirada Dadka</string>
+    <string name="coordinates_label">Isku-duwaha juqraafi</string>
+    <string name="region_capital_format">Magaalo Madaxda: %1$s</string>
+    <string name="region_admin_format">Xarunta maamulka: %1$s</string>
+    <string name="district_parent_format">Gobolka: %1$s</string>
+    <string name="district_admin_format">Xarunta maamulka: %1$s</string>
+    <string name="district_list_subtitle_format">%1$d degmo • Gobolka %2$s</string>
+    <string name="district_area_format">Bedka: %1$.1f km²</string>
+    <string name="coordinates_format">Isku-duwaha: %1$.4f, %2$.4f</string>
+    <string name="verified_admin_data">Xogta maamulka: la xaqiijiyay</string>
+    <string name="requires_verification">Xaqiijin dheeraad ah ayaa loo baahan yahay</string>
+    <string name="content_needs_verification">Qoraalka sharraxaadda wuxuu ka yimid xogta hore ee app-ka; xaqiijin dheeraad ah ayaa loo baahan yahay.</string>
+    <string name="verified_ocha_v03">OCHA COD-AB v03</string>
+    <string name="coordinate_note">Isku-duwaha waa bartamaha maamulka OCHA, ma aha goobta saxda ah ee magaalada.</string>
+    <string name="source_attribution_format">Isha: %1$s • %2$s</string>
+    <string name="verified_on_format">La xaqiijiyay: %1$s</string>
+
+    <string name="section_overview">Guudmarka</string>
+    <string name="section_admin">Macluumaadka Maamulka</string>
+    <string name="section_geography">Juqraafi</string>
+    <string name="section_economy">Dhaqaalaha</string>
+    <string name="section_agriculture">Beeraha</string>
+    <string name="section_livestock">Xoolaha</string>
+    <string name="section_fishing">Kaluumaysiga</string>
+    <string name="section_trade">Ganacsiga</string>
+    <string name="section_resources">Khayraadka Dabiiciga ah</string>
+    <string name="section_places">Meelaha Caanka Ah</string>
+    <string name="section_history">Taariikhda</string>
+    <string name="section_population">Tirada Dadka</string>
+    <string name="section_features">Astaamaha</string>
+    <string name="section_landmarks">Meelaha Xusuusta</string>
+    <string name="section_location">Goobta</string>
+    <string name="section_transportation">Gaadiidka</string>
+    <string name="section_source_status">Isha iyo Xaqiijinta</string>
+    <string name="section_districts">Degmooyinka Gobolka</string>
+    <string name="section_climate">Cimilada</string>
+
+    <string name="education_title">Waxbarasho</string>
+    <string name="education_subtitle">Qaybaha aqooneed ee la xiriira Soomaaliya.</string>
+    <string name="education_source_note">Xogta waxbarashada waxay ka timaadaa faylasha JSON ee app-ka iyo isha PDF ee la xustay. Qoraalka sharraxaadda wuxuu u baahan yahay xaqiijin dheeraad ah marka loo baahdo.</string>
+    <string name="education_trade_note">Qaybta Ganacsiga waxay isku daraysaa xogta dhaqaalaha iyo juqraafiga ee app-ka.</string>
+    <string name="education_admin_note">Macluumaadka maamulka waxaa laga soo qaatay xogta gobollada iyo degmooyinka ee la xaqiijiyay.</string>
+    <string name="education_unavailable">Qaybtan xogteeda lama heli karin.</string>
+
+    <string name="category_geography">Juqraafi</string>
+    <string name="category_geography_desc">Bedka, xeebaha, webiyada iyo juqraafiga guud ee Soomaaliya.</string>
+    <string name="category_economy">Dhaqaalaha</string>
+    <string name="category_economy_desc">Xoolaha, beeraha, ganacsiga iyo warshadaha taariikhiga ah.</string>
+    <string name="category_agriculture">Beeraha</string>
+    <string name="category_agriculture_desc">Dalagyada, xilliyada bislaanshaha iyo geedaha miroodka.</string>
+    <string name="category_livestock">Xoolaha</string>
+    <string name="category_livestock_desc">Noocyada xoolaha, ereyada Soomaaliga iyo xilliyada rimaada.</string>
+    <string name="category_fishing">Kaluumaysiga</string>
+    <string name="category_fishing_desc">Xeebta, dekedaha iyo khayraadka badda.</string>
+    <string name="category_trade">Ganacsiga</string>
+    <string name="category_trade_desc">Ganacsiga, dekedaha iyo isku xirka dhaqaalaha.</string>
+    <string name="category_resources">Khayraadka Dabiiciga ah</string>
+    <string name="category_resources_desc">Macdanta, saliidda, gaaska iyo khayraadka kale.</string>
+    <string name="category_history">Meelaha Taariikhiga ah</string>
+    <string name="category_history_desc">Taariikhda, dhacdooyinka iyo goobaha taariikhiga ah.</string>
+    <string name="category_famous_places">Meelaha Caanka Ah</string>
+    <string name="category_famous_places_desc">Goobaha caanka ah iyo dhaxalka dalka.</string>
+    <string name="category_admin">Macluumaadka Maamulka</string>
+    <string name="category_admin_desc">Gobollada, degmooyinka, P-codes iyo xogta maamulka.</string>
+
+    <string name="about_title">Nagu Saabsan</string>
+    <string name="about_app_body">BARO DALKAAGA waa app waxbarasho oo ku qoran af-Soomaali. Waxay isku daraysaa khariidadda Soomaaliya, xogta maamulka ee gobollada iyo degmooyinka, iyo qaybo waxbarasho oo ku saabsan juqraafiga, dhaqaalaha, taariikhda iyo dhaqanka.</string>
+    <string name="about_sources_title">Ishaha Xogta</string>
+    <string name="about_data_title">Xogta Maamulka</string>
+    <string name="about_data_body">Magacyada rasmiga ah, P-codes, bedka iyo isku-duwaha gobollada iyo degmooyinka waxay ku saleysan yihiin OCHA Somalia COD-AB v03. Qoraalka sharraxaadda wuxuu ka yimid xogta hore ee app-ka, waana in si gaar ah loo xaqiijiyo marka loo baahdo.</string>
+    <string name="about_language_title">Luqadda</string>
+    <string name="about_language_body">App-kan waxaa loo qorsheeyay dadka Soomaaliga ku hadla. Bogagga, badhanka iyo fariimaha waa af-Soomaali. Magacyada juqraafiga iyo maamulka waxaa loo dayactiray sidii rasmiga ahaa.</string>
+    <string name="about_map_title">Khariidadda</string>
+    <string name="about_map_body">Khariidadda waxay leedahay qaab online iyo offline, isku xirka xuduudaha gobollada, calaamadaha degmooyinka iyo beddelka otomaatiga ah marka internet-ka maqan yahay.</string>
+    <string name="about_disclaimer">Xogta waxbarashada waa loogu talagalay aqoon guud. Macluumaadka sharraxaadda ee aan la xaqiijin waa in loo arkaa mid u baahan xaqiijin dheeraad ah.</string>
+    <string name="about_version">Nooca 1.0</string>
+    <string name="primary_source_label">Isha koowaad</string>
+
+    <string name="status_online">Toos</string>
+    <string name="status_offline">Kayd</string>
+    <string name="recenter_map">Khariidadda Dhexeey</string>
+    <string name="encyclopedia">Aqoonta Dalka</string>
+    <string name="capital_label_short">Magaalo Madaxda:</string>
+    <string name="area_label_short">Bedka:</string>
+    <string name="population_label_short">Tirada Dadka:</string>
+    <string name="overview_tab">Guudmarka</string>
+    <string name="districts_tab">Degmooyinka</string>
+    <string name="economy_tab">Dhaqaalaha &amp; Beeraha</string>
+    <string name="history_tab">Taariikhda</string>
+    <string name="sources_tag">Xogta: PDF &amp; Baaritaan</string>
+    <string name="select_region_prompt">Taabo gobol ama degmo si aad faahfaahin kaga hesho</string>
+    <string name="zoom_in">Soo Dhawee</string>
+    <string name="zoom_out">Fogee</string>
+    <string name="explore_regions">Sahami Gobollada</string>
+</resources>

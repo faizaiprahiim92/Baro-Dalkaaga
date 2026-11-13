@@ -1,0 +1,2576 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "baki",
+        "region_id": "awdal",
+        "name": "Baki",
+        "district_id": "baki",
+        "pcode": "SO1102",
+        "official_name": "Baki",
+        "aliases": [],
+        "area_km2": 3421.1,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.520428,
+          10.194232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "boorame",
+        "region_id": "awdal",
+        "name": "Boorame",
+        "district_id": "boorame",
+        "pcode": "SO1101",
+        "official_name": "Borama",
+        "aliases": [
+          "Borama"
+        ],
+        "area_km2": 3087.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.180748,
+          10.096405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "saylac",
+        "region_id": "awdal",
+        "name": "Saylac",
+        "district_id": "saylac",
+        "pcode": "SO1104",
+        "official_name": "Zeylac",
+        "aliases": [
+          "Zeylac",
+          "Zeila"
+        ],
+        "area_km2": 6039.3,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.261876,
+          10.902765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lughaye",
+        "region_id": "awdal",
+        "name": "Lughaye",
+        "district_id": "lughaye",
+        "pcode": "SO1103",
+        "official_name": "Lughaye",
+        "aliases": [
+          "Lughaya"
+        ],
+        "area_km2": 3337.3,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.575437,
+          10.655533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hargeysa",
+        "region_id": "waqooyi_galbeed",
+        "name": "Hargeysa",
+        "district_id": "hargeysa",
+        "pcode": "SO1201",
+        "official_name": "Hargeysa",
+        "aliases": [
+          "Hargeisa"
+        ],
+        "area_km2": 13710.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.22031,
+          9.5462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "berbera",
+        "region_id": "waqooyi_galbeed",
+        "name": "Berbera",
+        "district_id": "berbera",
+        "pcode": "SO1202",
+        "official_name": "Berbera",
+        "aliases": [],
+        "area_km2": 10259.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.343899,
+          10.403336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "gabiley",
+        "region_id": "waqooyi_galbeed",
+        "name": "Gabiley",
+        "district_id": "gabiley",
+        "pcode": "SO1203",
+        "official_name": "Gebiley",
+        "aliases": [
+          "Gebiley"
+        ],
+        "area_km2": 4278.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.647256,
+          9.824982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "burco",
+        "region_id": "togdheer",
+        "name": "Burco",
+        "district_id": "burco",
+        "pcode": "SO1301",
+        "official_name": "Burco",
+        "aliases": [
+          "Burao"
+        ],
+        "area_km2": 16071.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.736983,
+          9.193955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "oodweyne",
+        "region_id": "togdheer",
+        "name": "Oodweyne",
+        "district_id": "oodweyne",
+        "pcode": "SO1303",
+        "official_name": "Owdweyne",
+        "aliases": [
+          "Owdweyne"
+        ],
+        "area_km2": 8353.8,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.986968,
+          9.25862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sheekh",
+        "region_id": "togdheer",
+        "name": "Sheekh",
+        "district_id": "sheekh",
+        "pcode": "SO1304",
+        "official_name": "Sheikh",
+        "aliases": [
+          "Sheikh"
+        ],
+        "area_km2": 2963.3,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.37836,
+          9.98644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "buuhoodle",
+        "region_id": "togdheer",
+        "name": "Buuhoodle",
+        "district_id": "buuhoodle",
+        "pcode": "SO1302",
+        "official_name": "Buuhoodle",
+        "aliases": [
+          "Buhoodle"
+        ],
+        "area_km2": 6786.1,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.654216,
+          8.33615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ceerigaabo",
+        "region_id": "sanaag",
+        "name": "Ceerigaabo",
+        "district_id": "ceerigaabo",
+        "pcode": "SO1501",
+        "official_name": "Ceerigaabo",
+        "aliases": [
+          "Erigavo"
+        ],
+        "area_km2": 25966.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.913592,
+          10.338544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "laasqoray",
+        "region_id": "sanaag",
+        "name": "Laasqoray",
+        "district_id": "laasqoray",
+        "pcode": "SO1503",
+        "official_name": "Laasqoray",
+        "aliases": [
+          "Las Khorey",
+          "Lasqoray"
+        ],
+        "area_km2": 12173.1,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.823804,
+          10.461544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ceelafweyn",
+        "region_id": "sanaag",
+        "name": "Ceelafweyn",
+        "district_id": "ceelafweyn",
+        "pcode": "SO1502",
+        "official_name": "Ceel Afweyn",
+        "aliases": [
+          "Ceel Afweyn",
+          "El Afweyn"
+        ],
+        "area_km2": 15670.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.695729,
+          10.139704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "badhan",
+        "region_id": "sanaag",
+        "name": "Badhan",
+        "district_id": "badhan",
+        "pcode": null,
+        "official_name": null,
+        "aliases": [
+          "Badhan",
+          "Baran",
+          "Baran Buraan"
+        ],
+        "area_km2": null,
+        "source": "Existing app GeoJSON",
+        "source_url": null,
+        "source_version": null,
+        "verified_on": "2026-11-13",
+        "verification_status": "requires_secondary_verification",
+        "coordinate_status": "unverified"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.33,
+          10.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "laascaanood",
+        "region_id": "sool",
+        "name": "Laascaanood",
+        "district_id": "laascaanood",
+        "pcode": "SO1401",
+        "official_name": "Laas Caanood",
+        "aliases": [
+          "Laas Caanood",
+          "Las Anod"
+        ],
+        "area_km2": 11564.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.65733,
+          8.434566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "taleex",
+        "region_id": "sool",
+        "name": "Taleex",
+        "district_id": "taleex",
+        "pcode": "SO1403",
+        "official_name": "Taleex",
+        "aliases": [
+          "Taleh"
+        ],
+        "area_km2": 8589.2,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.570768,
+          9.169449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caynabo",
+        "region_id": "sool",
+        "name": "Caynabo",
+        "district_id": "caynabo",
+        "pcode": "SO1402",
+        "official_name": "Caynabo",
+        "aliases": [
+          "Aynabo"
+        ],
+        "area_km2": 8073.4,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.535873,
+          9.384307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "xudun",
+        "region_id": "sool",
+        "name": "Xudun",
+        "district_id": "xudun",
+        "pcode": "SO1404",
+        "official_name": "Xudun",
+        "aliases": [],
+        "area_km2": 9104.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.486093,
+          9.039297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "boosaaso",
+        "region_id": "bari",
+        "name": "Boosaaso",
+        "district_id": "boosaaso",
+        "pcode": "SO1601",
+        "official_name": "Bossaso",
+        "aliases": [
+          "Bossaso",
+          "Bosaso"
+        ],
+        "area_km2": 7878.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.427619,
+          10.967167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "qardho",
+        "region_id": "bari",
+        "name": "Qardho",
+        "district_id": "qardho",
+        "pcode": "SO1606",
+        "official_name": "Qardho",
+        "aliases": [
+          "Gardo"
+        ],
+        "area_km2": 18631.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.567912,
+          9.4153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "qandala",
+        "region_id": "bari",
+        "name": "Qandala",
+        "district_id": "qandala",
+        "pcode": "SO1605",
+        "official_name": "Qandala",
+        "aliases": [
+          "Candala"
+        ],
+        "area_km2": 7397.3,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.091387,
+          11.087081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "iskushuban",
+        "region_id": "bari",
+        "name": "Iskushuban",
+        "district_id": "iskushuban",
+        "pcode": "SO1604",
+        "official_name": "Iskushuban",
+        "aliases": [],
+        "area_km2": 18349.7,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.789623,
+          10.655944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bandarbeyla",
+        "region_id": "bari",
+        "name": "Bandarbeyla",
+        "district_id": "bandarbeyla",
+        "pcode": "SO1602",
+        "official_name": "Bandarbeyla",
+        "aliases": [
+          "Bander Beyla"
+        ],
+        "area_km2": 11290.2,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.288569,
+          9.127108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caluula",
+        "region_id": "bari",
+        "name": "Caluula",
+        "district_id": "caluula",
+        "pcode": "SO1603",
+        "official_name": "Caluula",
+        "aliases": [
+          "Alula"
+        ],
+        "area_km2": 4529.4,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.855025,
+          11.691701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "garoowe",
+        "region_id": "nugaal",
+        "name": "Garoowe",
+        "district_id": "garoowe",
+        "pcode": "SO1701",
+        "official_name": "Garoowe",
+        "aliases": [
+          "Garowe"
+        ],
+        "area_km2": 8594.7,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.822115,
+          8.593328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "eyl",
+        "region_id": "nugaal",
+        "name": "Eyl",
+        "district_id": "eyl",
+        "pcode": "SO1703",
+        "official_name": "Eyl",
+        "aliases": [],
+        "area_km2": 9308.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.562201,
+          8.039145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "burtinle",
+        "region_id": "nugaal",
+        "name": "Burtinle",
+        "district_id": "burtinle",
+        "pcode": "SO1702",
+        "official_name": "Burtinle",
+        "aliases": [],
+        "area_km2": 9664.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.491163,
+          7.869687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "gaalkacyo",
+        "region_id": "mudug",
+        "name": "Gaalkacyo",
+        "district_id": "gaalkacyo",
+        "pcode": "SO1801",
+        "official_name": "Gaalkacyo",
+        "aliases": [
+          "Galkayo"
+        ],
+        "area_km2": 15227.4,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.896727,
+          6.928902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hobyo",
+        "region_id": "mudug",
+        "name": "Hobyo",
+        "district_id": "hobyo",
+        "pcode": "SO1803",
+        "official_name": "Hobyo",
+        "aliases": [],
+        "area_km2": 25450.7,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.165689,
+          5.908921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jariiban",
+        "region_id": "mudug",
+        "name": "Jariiban",
+        "district_id": "jariiban",
+        "pcode": "SO1804",
+        "official_name": "Jariiban",
+        "aliases": [
+          "Jariban"
+        ],
+        "area_km2": 10926.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.98836,
+          7.139027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "xarardheere",
+        "region_id": "mudug",
+        "name": "Xarardheere",
+        "district_id": "xarardheere",
+        "pcode": "SO1805",
+        "official_name": "Xarardheere",
+        "aliases": [
+          "Harardhere"
+        ],
+        "area_km2": 5124.2,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.84847,
+          4.785953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "galdogob",
+        "region_id": "mudug",
+        "name": "Galdogob",
+        "district_id": "galdogob",
+        "pcode": "SO1802",
+        "official_name": "Galdogob",
+        "aliases": [
+          "Goldogob"
+        ],
+        "area_km2": 1987.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.223554,
+          7.045031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dhuusamareeb",
+        "region_id": "galgaduud",
+        "name": "Dhuusamareeb",
+        "district_id": "dhuusamareeb",
+        "pcode": "SO1901",
+        "official_name": "Dhuusamarreeb",
+        "aliases": [
+          "Dhuusamarreeb"
+        ],
+        "area_km2": 12700.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.76875,
+          5.495518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ceelbuur",
+        "region_id": "galgaduud",
+        "name": "Ceelbuur",
+        "district_id": "ceelbuur",
+        "pcode": "SO1904",
+        "official_name": "Ceel Buur",
+        "aliases": [
+          "Ceel Buur",
+          "El Buur"
+        ],
+        "area_km2": 13354.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.8249,
+          4.682058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caabudwaaq",
+        "region_id": "galgaduud",
+        "name": "Caabudwaaq",
+        "district_id": "caabudwaaq",
+        "pcode": "SO1902",
+        "official_name": "Cabudwaaq",
+        "aliases": [
+          "Cabudwaaq",
+          "Abudwak"
+        ],
+        "area_km2": 6408.2,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.143691,
+          5.847084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cadaado",
+        "region_id": "galgaduud",
+        "name": "Cadaado",
+        "district_id": "cadaado",
+        "pcode": "SO1903",
+        "official_name": "Cadaado",
+        "aliases": [
+          "Adado"
+        ],
+        "area_km2": 6449.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.075637,
+          6.156927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ceeldheer",
+        "region_id": "galgaduud",
+        "name": "Ceeldheer",
+        "district_id": "ceeldheer",
+        "pcode": "SO1905",
+        "official_name": "Ceel Dheer",
+        "aliases": [
+          "Ceel Dheer",
+          "El Dher"
+        ],
+        "area_km2": 10366.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.959693,
+          3.983758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "beledweyne",
+        "region_id": "hiiraan",
+        "name": "Beledweyne",
+        "district_id": "beledweyne",
+        "pcode": "SO2001",
+        "official_name": "Belet Weyne",
+        "aliases": [
+          "Belet Weyne",
+          "Beled Weyne"
+        ],
+        "area_km2": 14684.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.382607,
+          4.829909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "buuloburte",
+        "region_id": "hiiraan",
+        "name": "Buuloburte",
+        "district_id": "buuloburte",
+        "pcode": "SO2002",
+        "official_name": "Bulo Burto",
+        "aliases": [
+          "Bulo Burto",
+          "Buloburde"
+        ],
+        "area_km2": 16046.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.52534,
+          3.817132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jalalaqsi",
+        "region_id": "hiiraan",
+        "name": "Jalalaqsi",
+        "district_id": "jalalaqsi",
+        "pcode": "SO2003",
+        "official_name": "Jalalaqsi",
+        "aliases": [],
+        "area_km2": 3122.7,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.611006,
+          3.387207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "matabaan",
+        "region_id": "hiiraan",
+        "name": "Matabaan",
+        "district_id": "matabaan",
+        "pcode": null,
+        "official_name": null,
+        "aliases": [
+          "Mataban"
+        ],
+        "area_km2": null,
+        "source": "Existing app GeoJSON",
+        "source_url": null,
+        "source_version": null,
+        "verified_on": "2026-11-13",
+        "verification_status": "requires_secondary_verification",
+        "coordinate_status": "unverified"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.55,
+          5.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jowhar",
+        "region_id": "shabeellaha_dhexe",
+        "name": "Jowhar",
+        "district_id": "jowhar",
+        "pcode": "SO2101",
+        "official_name": "Jowhar",
+        "aliases": [],
+        "area_km2": 4636.4,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.555283,
+          2.985921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "balcad",
+        "region_id": "shabeellaha_dhexe",
+        "name": "Balcad",
+        "district_id": "balcad",
+        "pcode": "SO2103",
+        "official_name": "Balcad",
+        "aliases": [
+          "Balad"
+        ],
+        "area_km2": 4226.4,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.68534,
+          2.455811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cadale",
+        "region_id": "shabeellaha_dhexe",
+        "name": "Cadale",
+        "district_id": "cadale",
+        "pcode": "SO2104",
+        "official_name": "Cadale",
+        "aliases": [
+          "Adale"
+        ],
+        "area_km2": 5821.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.309844,
+          3.067923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "aadan_yabaal",
+        "region_id": "shabeellaha_dhexe",
+        "name": "Aadan Yabaal",
+        "district_id": "aadan_yabaal",
+        "pcode": "SO2102",
+        "official_name": "Adan Yabaal",
+        "aliases": [
+          "Adan Yabaal"
+        ],
+        "area_km2": 3976.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.545931,
+          3.512051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "xamarweyne",
+        "region_id": "banaadir",
+        "name": "Xamarweyne",
+        "district_id": "xamarweyne",
+        "pcode": "SO2206",
+        "official_name": "Hamar Weyne",
+        "aliases": [
+          "Hamar Weyne"
+        ],
+        "area_km2": 0.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.338808,
+          2.033884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hodan",
+        "region_id": "banaadir",
+        "name": "Hodan",
+        "district_id": "hodan",
+        "pcode": "SO2209",
+        "official_name": "Hodan",
+        "aliases": [],
+        "area_km2": 6.4,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.298948,
+          2.04557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "howlwadaag",
+        "region_id": "banaadir",
+        "name": "Howlwadaag",
+        "district_id": "howlwadaag",
+        "pcode": "SO2207",
+        "official_name": "Hawl Wadaag",
+        "aliases": [
+          "Hawl Wadaag"
+        ],
+        "area_km2": 3.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.319372,
+          2.048323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kaaraan",
+        "region_id": "banaadir",
+        "name": "Kaaraan",
+        "district_id": "kaaraan",
+        "pcode": "SO2211",
+        "official_name": "Karaan",
+        "aliases": [
+          "Karaan"
+        ],
+        "area_km2": 15.3,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.399586,
+          2.067087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bondhere",
+        "region_id": "banaadir",
+        "name": "Bondhere",
+        "district_id": "bondhere",
+        "pcode": "SO2201",
+        "official_name": "Bondhere",
+        "aliases": [
+          "Boondheere"
+        ],
+        "area_km2": 1.4,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.340529,
+          2.045235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cabdulasis",
+        "region_id": "banaadir",
+        "name": "Cabdulasis",
+        "district_id": "cabdulasis",
+        "pcode": "SO2202",
+        "official_name": "Cabdulasis",
+        "aliases": [
+          "Abdulaziz",
+          "Abdiaziz"
+        ],
+        "area_km2": 1.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.357496,
+          2.03955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "daynile",
+        "region_id": "banaadir",
+        "name": "Daynile",
+        "district_id": "daynile",
+        "pcode": "SO2203",
+        "official_name": "Daynile",
+        "aliases": [
+          "Dayniile"
+        ],
+        "area_km2": 46.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.278448,
+          2.073442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dharkenley",
+        "region_id": "banaadir",
+        "name": "Dharkenley",
+        "district_id": "dharkenley",
+        "pcode": "SO2204",
+        "official_name": "Dharkenley",
+        "aliases": [
+          "Dharkenleey"
+        ],
+        "area_km2": 23.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.246273,
+          2.003271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hamar_jabjab",
+        "region_id": "banaadir",
+        "name": "Hamar Jabjab",
+        "district_id": "hamar_jabjab",
+        "pcode": "SO2205",
+        "official_name": "Hamar Jabjab",
+        "aliases": [
+          "Hamar Jajab"
+        ],
+        "area_km2": 1.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.330196,
+          2.029266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heliwa",
+        "region_id": "banaadir",
+        "name": "Heliwa",
+        "district_id": "heliwa",
+        "pcode": "SO2208",
+        "official_name": "Heliwa",
+        "aliases": [
+          "Helliwa"
+        ],
+        "area_km2": 21.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.38357,
+          2.079623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kahda",
+        "region_id": "banaadir",
+        "name": "Kahda",
+        "district_id": "kahda",
+        "pcode": "SO2210",
+        "official_name": "Kahda",
+        "aliases": [
+          "Kaahda"
+        ],
+        "area_km2": 27.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.249588,
+          2.047108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "shangaani",
+        "region_id": "banaadir",
+        "name": "Shangaani",
+        "district_id": "shangaani",
+        "pcode": "SO2212",
+        "official_name": "Shangaani",
+        "aliases": [
+          "Shangani"
+        ],
+        "area_km2": 0.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.347287,
+          2.03744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "shibis",
+        "region_id": "banaadir",
+        "name": "Shibis",
+        "district_id": "shibis",
+        "pcode": "SO2213",
+        "official_name": "Shibis",
+        "aliases": [],
+        "area_km2": 2.1,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.353372,
+          2.046976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "waaberi",
+        "region_id": "banaadir",
+        "name": "Waaberi",
+        "district_id": "waaberi",
+        "pcode": "SO2214",
+        "official_name": "Waaberi",
+        "aliases": [
+          "Waberi"
+        ],
+        "area_km2": 5.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.312991,
+          2.018815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "wadajir",
+        "region_id": "banaadir",
+        "name": "Wadajir (Medina)",
+        "district_id": "wadajir",
+        "pcode": "SO2215",
+        "official_name": "Wadajir (Medina)",
+        "aliases": [
+          "Wadajir",
+          "Medina"
+        ],
+        "area_km2": 14.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.285723,
+          2.01532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "wardhigley",
+        "region_id": "banaadir",
+        "name": "Wardhigley",
+        "district_id": "wardhigley",
+        "pcode": "SO2216",
+        "official_name": "Wardhigley",
+        "aliases": [
+          "Wardhiigley"
+        ],
+        "area_km2": 5.3,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.33162,
+          2.053195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "yaaqshid",
+        "region_id": "banaadir",
+        "name": "Yaaqshid",
+        "district_id": "yaaqshid",
+        "pcode": "SO2217",
+        "official_name": "Yaaqshid",
+        "aliases": [
+          "Yaqshid"
+        ],
+        "area_km2": 5.8,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.346267,
+          2.068964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "marka",
+        "region_id": "shabeellaha_hoose",
+        "name": "Marka",
+        "district_id": "marka",
+        "pcode": "SO2301",
+        "official_name": "Marka",
+        "aliases": [
+          "Merca"
+        ],
+        "area_km2": 1033.1,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.664364,
+          1.711609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "baraawe",
+        "region_id": "shabeellaha_hoose",
+        "name": "Baraawe",
+        "district_id": "baraawe",
+        "pcode": "SO2303",
+        "official_name": "Baraawe",
+        "aliases": [
+          "Brava",
+          "Barawe"
+        ],
+        "area_km2": 3283.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.81409,
+          1.098297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "afgooye",
+        "region_id": "shabeellaha_hoose",
+        "name": "Afgooye",
+        "district_id": "afgooye",
+        "pcode": "SO2302",
+        "official_name": "Afgooye",
+        "aliases": [
+          "Afgoi"
+        ],
+        "area_km2": 3831.8,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.069732,
+          2.311676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "qoryooley",
+        "region_id": "shabeellaha_hoose",
+        "name": "Qoryooley",
+        "district_id": "qoryooley",
+        "pcode": "SO2305",
+        "official_name": "Qoryooley",
+        "aliases": [
+          "Qoryoley"
+        ],
+        "area_km2": 3213.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.437919,
+          1.957615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "wanlaweyn",
+        "region_id": "shabeellaha_hoose",
+        "name": "Wanlaweyn",
+        "district_id": "wanlaweyn",
+        "pcode": "SO2307",
+        "official_name": "Wanla Weyn",
+        "aliases": [
+          "Wanla Weyn"
+        ],
+        "area_km2": 5711.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.985743,
+          2.761235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kurtunwaarey",
+        "region_id": "shabeellaha_hoose",
+        "name": "Kurtunwaarey",
+        "district_id": "kurtunwaarey",
+        "pcode": "SO2304",
+        "official_name": "Kurtunwaarey",
+        "aliases": [
+          "Kurtunwarey"
+        ],
+        "area_km2": 2545.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.136403,
+          1.651699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sablaale",
+        "region_id": "shabeellaha_hoose",
+        "name": "Sablaale",
+        "district_id": "sablaale",
+        "pcode": "SO2306",
+        "official_name": "Sablaale",
+        "aliases": [
+          "Sablale"
+        ],
+        "area_km2": 5991.8,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.524413,
+          1.338371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "baydhabo",
+        "region_id": "baay",
+        "name": "Baydhabo",
+        "district_id": "baydhabo",
+        "pcode": "SO2401",
+        "official_name": "Baydhaba",
+        "aliases": [
+          "Baydhaba",
+          "Baidoa"
+        ],
+        "area_km2": 12909.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.61985,
+          3.216733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "buurhakaba",
+        "region_id": "baay",
+        "name": "Buurhakaba",
+        "district_id": "buurhakaba",
+        "pcode": "SO2402",
+        "official_name": "Buur Hakaba",
+        "aliases": [
+          "Buur Hakaba"
+        ],
+        "area_km2": 18026.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.025562,
+          2.501654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "diinsoor",
+        "region_id": "baay",
+        "name": "Diinsoor",
+        "district_id": "diinsoor",
+        "pcode": "SO2403",
+        "official_name": "Diinsoor",
+        "aliases": [
+          "Dinsoor"
+        ],
+        "area_km2": 9730.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.809064,
+          2.034648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "qansaxdheere",
+        "region_id": "baay",
+        "name": "Qansaxdheere",
+        "district_id": "qansaxdheere",
+        "pcode": "SO2404",
+        "official_name": "Qansax Dheere",
+        "aliases": [
+          "Qansax Dheere"
+        ],
+        "area_km2": 3265.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.837314,
+          2.811692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "xudur",
+        "region_id": "bakool",
+        "name": "Xudur",
+        "district_id": "xudur",
+        "pcode": "SO2501",
+        "official_name": "Xudur",
+        "aliases": [
+          "Hudur"
+        ],
+        "area_km2": 5431.7,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.968438,
+          4.036622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "waajid",
+        "region_id": "bakool",
+        "name": "Waajid",
+        "district_id": "waajid",
+        "pcode": "SO2504",
+        "official_name": "Waajid",
+        "aliases": [
+          "Wajid"
+        ],
+        "area_km2": 2803.4,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.430714,
+          3.804685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ceelbarde",
+        "region_id": "bakool",
+        "name": "Ceelbarde",
+        "district_id": "ceelbarde",
+        "pcode": "SO2502",
+        "official_name": "Ceel Barde",
+        "aliases": [
+          "Ceel Barde",
+          "El Barde"
+        ],
+        "area_km2": 7665.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.929046,
+          4.690216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tiyeeglow",
+        "region_id": "bakool",
+        "name": "Tiyeeglow",
+        "district_id": "tiyeeglow",
+        "pcode": "SO2503",
+        "official_name": "Tayeeglow",
+        "aliases": [
+          "Tayeeglow"
+        ],
+        "area_km2": 6595.1,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.541367,
+          3.811899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rab_dhuure",
+        "region_id": "bakool",
+        "name": "Rab Dhuure",
+        "district_id": "rab_dhuure",
+        "pcode": "SO2505",
+        "official_name": "Rab Dhuure",
+        "aliases": [
+          "Rabdhure"
+        ],
+        "area_km2": 3301.8,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.212174,
+          4.223502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "garbahaarey",
+        "region_id": "gedo",
+        "name": "Garbahaarey",
+        "district_id": "garbahaarey",
+        "pcode": "SO2601",
+        "official_name": "Garbahaarey",
+        "aliases": [
+          "Garbaharey"
+        ],
+        "area_km2": 8323.9,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.451719,
+          3.171317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "luuq",
+        "region_id": "gedo",
+        "name": "Luuq",
+        "district_id": "luuq",
+        "pcode": "SO2606",
+        "official_name": "Luuq",
+        "aliases": [
+          "Luuq",
+          "Luuq Ganaane"
+        ],
+        "area_km2": 8267.6,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.611178,
+          3.785295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "doolow",
+        "region_id": "gedo",
+        "name": "Doolow",
+        "district_id": "doolow",
+        "pcode": "SO2605",
+        "official_name": "Doolow",
+        "aliases": [
+          "Dolow"
+        ],
+        "area_km2": 1619.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.11792,
+          3.993182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "baardheere",
+        "region_id": "gedo",
+        "name": "Baardheere",
+        "district_id": "baardheere",
+        "pcode": "SO2602",
+        "official_name": "Baardheere",
+        "aliases": [
+          "Bardera"
+        ],
+        "area_km2": 15272.1,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.715738,
+          2.151752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "beledxaawo",
+        "region_id": "gedo",
+        "name": "Beledxaawo",
+        "district_id": "beledxaawo",
+        "pcode": "SO2603",
+        "official_name": "Belet Xaawo",
+        "aliases": [
+          "Belet Xaawo",
+          "Baled Hawo"
+        ],
+        "area_km2": 3804.8,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.708901,
+          3.402767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ceel_waaq",
+        "region_id": "gedo",
+        "name": "Ceel Waaq",
+        "district_id": "ceel_waaq",
+        "pcode": "SO2604",
+        "official_name": "Ceel Waaq",
+        "aliases": [
+          "El Wak"
+        ],
+        "area_km2": 7768.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.456165,
+          2.759049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "buaale",
+        "region_id": "jubbada_dhexe",
+        "name": "Bu'aale",
+        "district_id": "buaale",
+        "pcode": "SO2701",
+        "official_name": "Bu'aale",
+        "aliases": [
+          "Buale"
+        ],
+        "area_km2": 5490.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.856283,
+          1.117059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jilib",
+        "region_id": "jubbada_dhexe",
+        "name": "Jilib",
+        "district_id": "jilib",
+        "pcode": "SO2702",
+        "official_name": "Jilib",
+        "aliases": [],
+        "area_km2": 5250.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.071446,
+          0.697082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "saakow",
+        "region_id": "jubbada_dhexe",
+        "name": "Saakow",
+        "district_id": "saakow",
+        "pcode": "SO2703",
+        "official_name": "Saakow",
+        "aliases": [
+          "Sakow"
+        ],
+        "area_km2": 8050.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.171911,
+          1.606559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kismaayo",
+        "region_id": "jubbada_hoose",
+        "name": "Kismaayo",
+        "district_id": "kismaayo",
+        "pcode": "SO2801",
+        "official_name": "Kismaayo",
+        "aliases": [
+          "Kismayo"
+        ],
+        "area_km2": 9215.3,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.98645,
+          -0.514185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jamaame",
+        "region_id": "jubbada_hoose",
+        "name": "Jamaame",
+        "district_id": "jamaame",
+        "pcode": "SO2804",
+        "official_name": "Jamaame",
+        "aliases": [
+          "Jamame"
+        ],
+        "area_km2": 2149.0,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.738604,
+          0.050888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "afmadow",
+        "region_id": "jubbada_hoose",
+        "name": "Afmadow",
+        "district_id": "afmadow",
+        "pcode": "SO2802",
+        "official_name": "Afmadow",
+        "aliases": [],
+        "area_km2": 26757.4,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.834775,
+          0.546782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "badhaadhe",
+        "region_id": "jubbada_hoose",
+        "name": "Badhaadhe",
+        "district_id": "badhaadhe",
+        "pcode": "SO2803",
+        "official_name": "Badhaadhe",
+        "aliases": [
+          "Badhaadhe",
+          "Badhadhe",
+          "Raaskaambooni"
+        ],
+        "area_km2": 9761.5,
+        "source": "OCHA Somalia COD-AB",
+        "source_url": "https://data.humdata.org/en/dataset/cod-ab-som",
+        "source_version": "v03",
+        "verified_on": "2026-11-13",
+        "verification_status": "verified_ocha_v03",
+        "coordinate_status": "official"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.464708,
+          -0.889883
+        ]
+      }
+    }
+  ]
+}

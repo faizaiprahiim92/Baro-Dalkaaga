@@ -1,0 +1,66 @@
+{
+  "title": "Dalagyada Iyo Geed Miroodka Soomaaliya",
+  "crops_maturation": [
+    {
+      "crop": "Galeyda (Corn/Maize)",
+      "days": 90
+    },
+    {
+      "crop": "Mesegada (Sorghum)",
+      "days": 90
+    },
+    {
+      "crop": "Sisinta (Sesame)",
+      "days": 90
+    },
+    {
+      "crop": "Yaanyada (Tomato)",
+      "days": 90
+    },
+    {
+      "crop": "Digirta (Beans)",
+      "days": 80
+    },
+    {
+      "crop": "Lowska (Peanuts)",
+      "days": 100
+    },
+    {
+      "crop": "Bataatigu (Sweet Potato)",
+      "days": 120
+    },
+    {
+      "crop": "Muuska (Banana)",
+      "days": 180
+    },
+    {
+      "crop": "Babaayga (Papaya)",
+      "days": 180
+    },
+    {
+      "crop": "Cambaha (Mango)",
+      "days": "6 sano"
+    }
+  ],
+  "wild_fruits": [
+    "Hohob",
+    "Mareer",
+    "Gud",
+    "Dhafaruur",
+    "Dhuwan",
+    "Ontoro",
+    "Deegaan",
+    "Dhebi (Miraanyo)",
+    "Gob",
+    "Miracas",
+    "Tuke lalmi",
+    "Murcood",
+    "Kobash",
+    "Askax",
+    "Shanfarood",
+    "Barde",
+    "Dhamaag",
+    "Qoone"
+  ],
+  "source_tag": "PDF & Research"
+}

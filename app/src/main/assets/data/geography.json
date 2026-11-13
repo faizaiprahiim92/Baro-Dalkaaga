@@ -1,0 +1,74 @@
+{
+  "title": "Joqoraafiga Dalka Soomaaliya",
+  "total_area_km2": 635541,
+  "coastline_km": 3333,
+  "seas": [
+    "Badda Cas (Red Sea)",
+    "Badweynta Hindiya (Indian Ocean)"
+  ],
+  "coastal_cities": [
+    "Kismaanyo",
+    "Baraawe",
+    "Marka",
+    "Muqdisho",
+    "Hobyo",
+    "Bandarbeyla",
+    "Iskushuban",
+    "Boosaaso",
+    "Caluula",
+    "Berbera",
+    "Saylac"
+  ],
+  "rivers": [
+    {
+      "name": "Webiga Shabeelle",
+      "length_km": 1500,
+      "entry_point": "Feer-feer (Hiiraan)",
+      "cities_crossed": [
+        "Beledweyne",
+        "Buuloburte",
+        "Jowhar",
+        "Balcad",
+        "Afgooye",
+        "Jannaale"
+      ],
+      "end_point": "Dhaytubaako (u dhexeysa Jilib iyo Shalaambood)"
+    },
+    {
+      "name": "Webiga Jubba",
+      "length_km": 800,
+      "entry_point": "Doolow (Gedo)",
+      "cities_crossed": [
+        "Doolow",
+        "Luuq",
+        "Baardheere",
+        "Bu'aale",
+        "Jilib",
+        "Mareerey",
+        "Kabsuuma",
+        "Jamaame"
+      ],
+      "end_point": "Goobweyn (25km Kismaayo u jirta oo badda kaga daraa)"
+    }
+  ],
+  "distances_from_mogadishu": {
+    "Marka": "111 km",
+    "Jowhar": "90 km",
+    "Baydhabo": "250 km",
+    "Beledweyne": "360 km",
+    "Bu'aale": "485 km",
+    "Kismaayo": "500 km",
+    "Xudur": "430 km",
+    "Garbahaarey": "505 km",
+    "Gaalkacyo": "750 km",
+    "Dhuusamareeb": "550 km",
+    "Hargeysa": "1600 km",
+    "Laascaanood": "1220 km",
+    "Garoowe": "925 km",
+    "Boosaaso": "1505 km",
+    "Baki": "1600 km",
+    "Burco": "1340 km",
+    "Ceerigaabo": "1450 km"
+  },
+  "source_tag": "PDF & Research"
+}

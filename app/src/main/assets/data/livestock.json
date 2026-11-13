@@ -1,0 +1,70 @@
+{
+  "title": "Xoolaha Nool Iyo Terminology-ga Soomaalida",
+  "categories": {
+    "Ishkin": "Geela iyo Lo'da",
+    "Ari": "Riyaha iyo Idaha"
+  },
+  "camel_terms": {
+    "male": "Rati",
+    "female": "Hal",
+    "young": "Nirig / Qurbac"
+  },
+  "cattle_terms": {
+    "male": "Dibi",
+    "female": "Sac",
+    "young": "Weyl / Wayl / Aalo"
+  },
+  "goat_terms": {
+    "male": "Orgi",
+    "female": "Ri'",
+    "young": "Waxar / Maqal"
+  },
+  "sheep_terms": {
+    "male": "Wan (Sumal)",
+    "female": "Lax (Sabeen)",
+    "young": "Neyl (Baraar)"
+  },
+  "gestation_periods": [
+    {
+      "animal": "Lo'da (Cattle)",
+      "days": 285
+    },
+    {
+      "animal": "Geela (Camel)",
+      "days": 390
+    },
+    {
+      "animal": "Idaha (Sheep)",
+      "days": 150
+    },
+    {
+      "animal": "Riyaha (Goats)",
+      "days": 151
+    },
+    {
+      "animal": "Fardaha (Horses)",
+      "days": 340
+    },
+    {
+      "animal": "Dameeraha (Donkeys)",
+      "days": 370
+    },
+    {
+      "animal": "Eyda (Dogs)",
+      "days": 120
+    },
+    {
+      "animal": "Bisada (Cats)",
+      "days": 110
+    },
+    {
+      "animal": "Maroodiga (Elephant)",
+      "days": 630
+    },
+    {
+      "animal": "Digaaga (Chicken incubation)",
+      "days": 21
+    }
+  ],
+  "source_tag": "PDF & Research"
+}
